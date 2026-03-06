@@ -38,7 +38,8 @@ public class SecurityConfig {
 				.requestMatchers("/register-student",
 									"/login",
 									"/schools/new",
-									"/owners/new"
+									"/owners/new",
+					"/subscriptions/new"
 				).permitAll()
 
 				// PROTECTED CATCH-ALL (This protects unlisted POST/PUT/DELETE, etc.)
